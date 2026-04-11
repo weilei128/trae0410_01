@@ -1,0 +1,12 @@
+server:
+  port: 10011
+
+spring:
+  application:
+    name: todo-manager
+
+app:
+  csv:
+    file-path: data/todos.csv
+    user-file-path: data/users.csv
+    charset: UTF-8
